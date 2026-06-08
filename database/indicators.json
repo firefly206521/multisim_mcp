@@ -1,0 +1,144 @@
+﻿{
+    "ok":  true,
+    "families":  [
+                     {
+                         "family":  "VOLTMETER",
+                         "count":  4,
+                         "components":  [
+                                            "VOLTMETER_H",
+                                            "VOLTMETER_HR",
+                                            "VOLTMETER_V",
+                                            "VOLTMETER_VR"
+                                        ]
+                     },
+                     {
+                         "family":  "AMMETER",
+                         "count":  4,
+                         "components":  [
+                                            "AMMETER_H",
+                                            "AMMETER_HR",
+                                            "AMMETER_V",
+                                            "AMMETER_VR"
+                                        ]
+                     },
+                     {
+                         "family":  "PROBE",
+                         "count":  12,
+                         "components":  [
+                                            "PROBE",
+                                            "PROBE_BLUE",
+                                            "PROBE_DIG",
+                                            "PROBE_DIG_BLUE",
+                                            "PROBE_DIG_GREEN",
+                                            "PROBE_DIG_ORANGE",
+                                            "PROBE_DIG_RED",
+                                            "PROBE_DIG_YELLOW",
+                                            "PROBE_GREEN",
+                                            "PROBE_ORANGE",
+                                            "PROBE_RED",
+                                            "PROBE_YELLOW"
+                                        ]
+                     },
+                     {
+                         "family":  "BUZZER",
+                         "count":  2,
+                         "components":  [
+                                            "BUZZER",
+                                            "SONALERT"
+                                        ]
+                     },
+                     {
+                         "family":  "LAMP",
+                         "count":  9,
+                         "components":  [
+                                            "100V_100W",
+                                            "120V_100W",
+                                            "120V_250W",
+                                            "12V_10W",
+                                            "12V_25W",
+                                            "28V_7.5W",
+                                            "30V_10W",
+                                            "4V_0.5W",
+                                            "5V_1W"
+                                        ]
+                     },
+                     {
+                         "family":  "VIRTUAL_LAMP",
+                         "count":  1,
+                         "components":  [
+                                            "LAMP_VIRTUAL"
+                                        ]
+                     },
+                     {
+                         "family":  "HEX_DISPLAY",
+                         "count":  55,
+                         "components":  [
+                                            "ALPHA_NUMERIC_COM_A_BLUE",
+                                            "ALPHA_NUMERIC_COM_A_GREEN",
+                                            "ALPHA_NUMERIC_COM_A_ORANGE",
+                                            "ALPHA_NUMERIC_COM_A_RED",
+                                            "ALPHA_NUMERIC_COM_A_YELLOW",
+                                            "ALPHA_NUMERIC_COM_K_BLUE",
+                                            "ALPHA_NUMERIC_COM_K_GREEN",
+                                            "ALPHA_NUMERIC_COM_K_ORANGE",
+                                            "ALPHA_NUMERIC_COM_K_RED",
+                                            "ALPHA_NUMERIC_COM_K_YELLOW",
+                                            "DCD_HEX",
+                                            "DCD_HEX_BLUE",
+                                            "DCD_HEX_DIG_BLUE",
+                                            "DCD_HEX_DIG_GREEN",
+                                            "DCD_HEX_DIG_ORANGE",
+                                            "DCD_HEX_DIG_RED",
+                                            "DCD_HEX_DIG_YELLOW",
+                                            "DCD_HEX_GREEN",
+                                            "DCD_HEX_ORANGE",
+                                            "DCD_HEX_YELLOW",
+                                            "PLUS_MINUS_ONE",
+                                            "PLUS_MINUS_ONE_BLUE",
+                                            "PLUS_MINUS_ONE_GREEN",
+                                            "PLUS_MINUS_ONE_ORANGE",
+                                            "PLUS_MINUS_ONE_YELLOW",
+                                            "SEVEN_SEG_COM_A",
+                                            "SEVEN_SEG_COM_A_BLUE",
+                                            "SEVEN_SEG_COM_A_GREEN",
+                                            "SEVEN_SEG_COM_A_ORANGE",
+                                            "SEVEN_SEG_COM_A_YELLOW",
+                                            "SEVEN_SEG_COM_K",
+                                            "SEVEN_SEG_COM_K_BLUE",
+                                            "SEVEN_SEG_COM_K_GREEN",
+                                            "SEVEN_SEG_COM_K_ORANGE",
+                                            "SEVEN_SEG_COM_K_YELLOW",
+                                            "SEVEN_SEG_DECIMAL_COM_A",
+                                            "SEVEN_SEG_DECIMAL_COM_A_BLUE",
+                                            "SEVEN_SEG_DECIMAL_COM_A_GREEN",
+                                            "SEVEN_SEG_DECIMAL_COM_A_ORANGE",
+                                            "SEVEN_SEG_DECIMAL_COM_A_YELLOW",
+                                            "SEVEN_SEG_DECIMAL_COM_K",
+                                            "SEVEN_SEG_DECIMAL_COM_K_BLUE",
+                                            "SEVEN_SEG_DECIMAL_COM_K_GREEN",
+                                            "SEVEN_SEG_DECIMAL_COM_K_ORANGE",
+                                            "SEVEN_SEG_DECIMAL_COM_K_YELLOW",
+                                            "SEVEN_SEG_TWO-DIGIT_COM_A",
+                                            "SEVEN_SEG_TWO-DIGIT_COM_A_BLUE",
+                                            "SEVEN_SEG_TWO-DIGIT_COM_A_GREEN",
+                                            "SEVEN_SEG_TWO-DIGIT_COM_A_ORANGE",
+                                            "SEVEN_SEG_TWO-DIGIT_COM_A_YELLOW",
+                                            "SEVEN_SEG_TWO-DIGIT_COM_K",
+                                            "SEVEN_SEG_TWO-DIGIT_COM_K_BLUE",
+                                            "SEVEN_SEG_TWO-DIGIT_COM_K_GREEN",
+                                            "SEVEN_SEG_TWO-DIGIT_COM_K_ORANGE",
+                                            "SEVEN_SEG_TWO-DIGIT_COM_K_YELLOW"
+                                        ]
+                     },
+                     {
+                         "family":  "BARGRAPH",
+                         "count":  3,
+                         "components":  [
+                                            "DCD_BARGRAPH",
+                                            "LVL_BARGRAPH",
+                                            "UNDCD_BARGRAPH"
+                                        ]
+                     }
+                 ],
+    "total_components":  90
+}

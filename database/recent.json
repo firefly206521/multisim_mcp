@@ -1,0 +1,37 @@
+[
+  {
+    "name": "AC_CURRENT",
+    "group": "Sources",
+    "family": "SIGNAL_CURRENT_SOURCES"
+  },
+  {
+    "name": "RESISTOR_RATED",
+    "group": "basic",
+    "family": "RATED_VIRTUAL"
+  },
+  {
+    "name": "COUPLED_INDUCTORS",
+    "group": "basic",
+    "family": "TRANSFORMER"
+  },
+  {
+    "name": "CAPACITOR_RATED",
+    "group": "basic",
+    "family": "RATED_VIRTUAL"
+  },
+  {
+    "name": "INDUCTOR_RATED",
+    "group": "basic",
+    "family": "RATED_VIRTUAL"
+  },
+  {
+    "name": "AC_POWER",
+    "group": "sources",
+    "family": "POWER_SOURCES"
+  },
+  {
+    "name": "DC_POWER",
+    "group": "Sources",
+    "family": "POWER_SOURCES"
+  }
+]

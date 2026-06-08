@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+*.lnk
+.venv/
+venv/
+*.log
+.claude/

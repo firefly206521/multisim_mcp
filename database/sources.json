@@ -1,0 +1,134 @@
+﻿{
+    "ok":  true,
+    "families":  [
+                     {
+                         "family":  "POWER_SOURCES",
+                         "count":  21,
+                         "components":  [
+                                            "AC_POWER",
+                                            "DC_POWER",
+                                            "DGND",
+                                            "GROUND",
+                                            "GROUND_REF1",
+                                            "GROUND_REF2",
+                                            "GROUND_REF3",
+                                            "GROUND_REF4",
+                                            "GROUND_REF5",
+                                            "NON_IDEAL_BATTERY",
+                                            "THREE_PHASE_DELTA",
+                                            "THREE_PHASE_WYE",
+                                            "V_REF1",
+                                            "V_REF2",
+                                            "V_REF3",
+                                            "V_REF4",
+                                            "V_REF5",
+                                            "VCC",
+                                            "VDD",
+                                            "VEE",
+                                            "VSS"
+                                        ]
+                     },
+                     {
+                         "family":  "SIGNAL_VOLTAGE_SOURCES",
+                         "count":  15,
+                         "components":  [
+                                            "AC_VOLTAGE",
+                                            "AM_VOLTAGE",
+                                            "BIPOLAR_VOLTAGE",
+                                            "CHIRP_VOLTAGE",
+                                            "CLOCK_VOLTAGE",
+                                            "DC_INTERACTIVE_VOLTAGE",
+                                            "EXPONENTIAL_VOLTAGE",
+                                            "FM_VOLTAGE",
+                                            "LVM_VOLTAGE",
+                                            "PIECEWISE_LINEAR_VOLTAGE",
+                                            "PULSE_VOLTAGE",
+                                            "STEP_VOLTAGE",
+                                            "TDM_VOLTAGE",
+                                            "THERMAL_NOISE",
+                                            "TRIANGULAR_VOLTAGE"
+                                        ]
+                     },
+                     {
+                         "family":  "SIGNAL_CURRENT_SOURCES",
+                         "count":  14,
+                         "components":  [
+                                            "AC_CURRENT",
+                                            "BIPOLAR_CURRENT",
+                                            "CHIRP_CURRENT",
+                                            "CLOCK_CURRENT",
+                                            "DC_CURRENT",
+                                            "DC_INTERACTIVE_CURRENT",
+                                            "EXPONENTIAL_CURRENT",
+                                            "FM_CURRENT",
+                                            "LVM_CURRENT",
+                                            "PIECEWISE_LINEAR_CURRENT",
+                                            "PULSE_CURRENT",
+                                            "STEP_CURRENT",
+                                            "TDM_CURRENT",
+                                            "TRIANGULAR_CURRENT"
+                                        ]
+                     },
+                     {
+                         "family":  "CONTROLLED_VOLTAGE_SOURCES",
+                         "count":  10,
+                         "components":  [
+                                            "ABM_VOLTAGE",
+                                            "CONTROLLED_ONE_SHOT",
+                                            "CURRENT_CONTROLLED_VOLTAGE_SOURCE",
+                                            "FSK_VOLTAGE",
+                                            "VOLTAGE_CONTROLLED_PIECEWISE_LINEAR_SOURCE",
+                                            "VOLTAGE_CONTROLLED_SINE_WAVE",
+                                            "VOLTAGE_CONTROLLED_SQUARE_WAVE",
+                                            "VOLTAGE_CONTROLLED_TRIANGLE_WAVE",
+                                            "VOLTAGE_CONTROLLED_VOLTAGE_SOURCE",
+                                            "VOLTAGE_TRIGGERED_PIECEWISE_LINEAR_SOURCE"
+                                        ]
+                     },
+                     {
+                         "family":  "CONTROLLED_CURRENT_SOURCES",
+                         "count":  3,
+                         "components":  [
+                                            "ABM_CURRENT",
+                                            "CURRENT_CONTROLLED_CURRENT_SOURCE",
+                                            "VOLTAGE_CONTROLLED_CURRENT_SOURCE"
+                                        ]
+                     },
+                     {
+                         "family":  "CONTROL_FUNCTION_BLOCKS",
+                         "count":  20,
+                         "components":  [
+                                            "ARBITRARY_LAPLACE_FUNCTION",
+                                            "CURRENT_LIMITER_BLOCK",
+                                            "DELAY",
+                                            "DIVIDER",
+                                            "FREQUENCY_TABLE_FUNCTION",
+                                            "GAIN_2_PIN",
+                                            "MULTIPLIER",
+                                            "NONLINEAR_DEPENDENT",
+                                            "PI_CONTROLLER",
+                                            "PID_CONTROLLER",
+                                            "POLYNOMIAL_VOLTAGE",
+                                            "TRANSFER_FUNCTION_BLOCK",
+                                            "VOLTAGE_CONTROLLED_LIMITER",
+                                            "VOLTAGE_DIFFERENTIATOR",
+                                            "VOLTAGE_GAIN_BLOCK",
+                                            "VOLTAGE_HYSTERESIS_BLOCK",
+                                            "VOLTAGE_INTEGRATOR",
+                                            "VOLTAGE_LIMITER",
+                                            "VOLTAGE_SLEW_RATE_BLOCK",
+                                            "VOLTAGE_SUMMER"
+                                        ]
+                     },
+                     {
+                         "family":  "DIGITAL_SOURCES",
+                         "count":  3,
+                         "components":  [
+                                            "DIGITAL_CLOCK",
+                                            "DIGITAL_CONSTANT",
+                                            "INTERACTIVE_DIGITAL_CONSTANT"
+                                        ]
+                     }
+                 ],
+    "total_components":  86
+}

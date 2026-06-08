@@ -1,0 +1,55 @@
+﻿{
+    "ok":  true,
+    "families":  [
+                     {
+                         "family":  "KEYPADS",
+                         "count":  3,
+                         "components":  [
+                                            "DTMF_KEYPAD",
+                                            "NUMERIC_KEYPAD_4X4",
+                                            "NUMERIC_KEYPAD_4X5"
+                                        ]
+                     },
+                     {
+                         "family":  "LCDS",
+                         "count":  16,
+                         "components":  [
+                                            "GRAPH_LCD_L",
+                                            "GRAPH_LCD_M",
+                                            "GRAPH_LCD_S",
+                                            "LCD_DISPLAY_08x1",
+                                            "LCD_DISPLAY_08x2",
+                                            "LCD_DISPLAY_10x2",
+                                            "LCD_DISPLAY_16x1",
+                                            "LCD_DISPLAY_16x2",
+                                            "LCD_DISPLAY_16x4",
+                                            "LCD_DISPLAY_20x2",
+                                            "LCD_DISPLAY_20x4",
+                                            "LCD_DISPLAY_24x2",
+                                            "LCD_DISPLAY_30x2",
+                                            "LCD_DISPLAY_32x2",
+                                            "LCD_DISPLAY_40x2",
+                                            "LCD_DISPLAY_4DIGIT"
+                                        ]
+                     },
+                     {
+                         "family":  "TERMINALS",
+                         "count":  1,
+                         "components":  [
+                                            "VTERM"
+                                        ]
+                     },
+                     {
+                         "family":  "MISC_PERIPHERALS",
+                         "count":  5,
+                         "components":  [
+                                            "CONVEYOR_BELT",
+                                            "HOLDING_TANK",
+                                            "INDICATOR",
+                                            "TRAFFIC_LIGHT",
+                                            "TRAFFIC_LIGHT_SINGLE"
+                                        ]
+                     }
+                 ],
+    "total_components":  25
+}

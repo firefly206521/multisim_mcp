@@ -1,0 +1,189 @@
+﻿{
+    "ok":  true,
+    "families":  [
+                     {
+                         "family":  "MACHINES",
+                         "count":  13,
+                         "components":  [
+                                            "BRUSHLESS_DC_MACHINE",
+                                            "BRUSHLESS_DC_MACHINE_HALL",
+                                            "DC_MACHINE_PERMANENT_MAGNET",
+                                            "DC_MACHINE_WOUND_FIELD",
+                                            "INDUCTION_MACHINE_SQUIRREL_CAGE",
+                                            "INDUCTION_MACHINE_SQUIRREL_CAGE_E",
+                                            "INDUCTION_MACHINE_WOUND",
+                                            "INDUCTION_MACHINE_WOUND_E",
+                                            "STEPPER_MOTOR_2PHASE",
+                                            "STEPPER_MOTOR_2PHASE_2WINDING",
+                                            "SYNCHRONOUS_MACHINE_PERMANENT_MAGNET",
+                                            "SYNCHRONOUS_MACHINE_PERMANENT_MAGNET_E",
+                                            "SYNCHRONOUS_MACHINE_PERMANENT_MAGNET_HALL"
+                                        ]
+                     },
+                     {
+                         "family":  "MOTION_CONTROLLERS",
+                         "count":  10,
+                         "components":  [
+                                            "6STEP_DECODER",
+                                            "ABC_TO_DQ",
+                                            "ANGLE_WRAP",
+                                            "DQ_TO_ABC",
+                                            "RAD_PER_SEC_TO_RPM",
+                                            "RAD_TO_DEG",
+                                            "RPM_TO_RAD_PER_SEC",
+                                            "STEPPER_FULLSTEP_2PHASE",
+                                            "STEPPER_HALFSTEP_2PHASE",
+                                            "STEPPER_WAVE_2PHASE"
+                                        ]
+                     },
+                     {
+                         "family":  "SENSORS",
+                         "count":  2,
+                         "components":  [
+                                            "INCREMENTAL_ENCODER",
+                                            "RESOLVER"
+                                        ]
+                     },
+                     {
+                         "family":  "MECHANICAL_LOADS",
+                         "count":  3,
+                         "components":  [
+                                            "ARBITRARY_LOAD",
+                                            "GEARS",
+                                            "INERTIAL_LOAD"
+                                        ]
+                     },
+                     {
+                         "family":  "TIMED_CONTACTS",
+                         "count":  4,
+                         "components":  [
+                                            "TIMED_NCTC",
+                                            "TIMED_NCTO",
+                                            "TIMED_NOTC",
+                                            "TIMED_NOTO"
+                                        ]
+                     },
+                     {
+                         "family":  "COILS_RELAYS",
+                         "count":  55,
+                         "components":  [
+                                            "CONTROL_1A",
+                                            "CONTROL_1C",
+                                            "CONTROL_2A",
+                                            "CONTROL_2C",
+                                            "CONTROL_3A",
+                                            "CONTROL_3C",
+                                            "CONTROL_4A",
+                                            "CONTROL_4C",
+                                            "CONTROL_NC",
+                                            "CONTROL_NO",
+                                            "COUNT_OFF",
+                                            "COUNT_OFF_HOLD",
+                                            "COUNT_OFF_RESET",
+                                            "COUNT_ON",
+                                            "COUNT_ON_HOLD",
+                                            "COUNT_ON_RESET",
+                                            "COUNT_UPDWN_OFF",
+                                            "COUNT_UPDWN_ON",
+                                            "ENERGIZING_COIL",
+                                            "ENERGIZING_COIL_AC",
+                                            "ENERGIZING_COIL_TIMED",
+                                            "FAST_1A",
+                                            "FAST_2A",
+                                            "FAST_3A",
+                                            "FAST_4A",
+                                            "MAG_OL_RELAY",
+                                            "MOTOR_1A",
+                                            "MOTOR_1C",
+                                            "MOTOR_2A",
+                                            "MOTOR_2C",
+                                            "MOTOR_3A",
+                                            "MOTOR_3C",
+                                            "MOTOR_4A",
+                                            "MOTOR_4C",
+                                            "NC_CONTACT",
+                                            "NO_CONTACT",
+                                            "REVERSE_1A",
+                                            "REVERSE_2A",
+                                            "REVERSE_3A",
+                                            "REVERSE_4A",
+                                            "SLOW_1A",
+                                            "SLOW_2A",
+                                            "SLOW_3A",
+                                            "SLOW_4A",
+                                            "THERMAL_OL_RELAY",
+                                            "TIME_DELAY_1A",
+                                            "TIME_DELAY_1C",
+                                            "TIME_DELAY_2A",
+                                            "TIME_DELAY_2C",
+                                            "TIME_DELAY_3A",
+                                            "TIME_DELAY_3C",
+                                            "TIME_DELAY_4A",
+                                            "TIME_DELAY_4C",
+                                            "TIME_DELAY_NC",
+                                            "TIME_DELAY_NO"
+                                        ]
+                     },
+                     {
+                         "family":  "SUPPLEMENTARY_SWITCHES",
+                         "count":  44,
+                         "components":  [
+                                            "3PDT_DB",
+                                            "3PDT_SB",
+                                            "3PST_DB",
+                                            "3PST_SB",
+                                            "4POS_ROTARY",
+                                            "5POS_ROTARY",
+                                            "6POS_ROTARY",
+                                            "7POS_ROTARY",
+                                            "8POS_ROTARY",
+                                            "AIR_NC",
+                                            "AIR_NO",
+                                            "ANTI_PLUG",
+                                            "DPDT_DB",
+                                            "DPDT_SB",
+                                            "DPST_2NC_DB",
+                                            "DPST_2NC_SB",
+                                            "DPST_2NO_DB",
+                                            "DPST_2NO_SB",
+                                            "FLOAT_NC",
+                                            "FLOAT_NO",
+                                            "FLOW_NC",
+                                            "FLOW_NO",
+                                            "FOOT_NC",
+                                            "FOOT_NO",
+                                            "HELD_CLOSED_LIMIT",
+                                            "HELD_OPEN_LIMIT",
+                                            "ILLUMINATED_PB",
+                                            "LIMIT_NC",
+                                            "LIMIT_NO",
+                                            "MUSHROOM_HEAD",
+                                            "PB_DPST",
+                                            "PB_NC",
+                                            "PB_NO",
+                                            "SPDT_DB",
+                                            "SPDT_SB",
+                                            "SPEED_F",
+                                            "SPEED_FR",
+                                            "SPST_NC_DB",
+                                            "SPST_NC_SB",
+                                            "SPST_NO_DB",
+                                            "SPST_NO_SB",
+                                            "TEMP_NC",
+                                            "TEMP_NO",
+                                            "WOBBLE_STICK"
+                                        ]
+                     },
+                     {
+                         "family":  "PROTECTION_DEVICES",
+                         "count":  4,
+                         "components":  [
+                                            "MAG_OL",
+                                            "OL",
+                                            "OVERLOAD",
+                                            "THERMAL_OL"
+                                        ]
+                     }
+                 ],
+    "total_components":  135
+}
